@@ -113,7 +113,7 @@ function NavBar({ themeMode, onToggleTheme }) {
                 <Stack direction="row" spacing={1.5} alignItems="center">
                     <IconButton
                         component="a"
-                        href="https://github.com/bilalabdulhadii/qr-barcode-toolkit"
+                        href="https://github.com/bilalabdulhadii/react-qr-barcode-toolkit"
                         target="_blank"
                         rel="noreferrer"
                         aria-label="GitHub"
